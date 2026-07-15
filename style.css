@@ -1,13 +1,13 @@
 /* ===========================================================
    LÚMINA — design tokens
-   Paleta: ivory quente + verde profundo + dourado champagne
+   Paleta: ivory quente + marrom profundo + dourado champagne
    =========================================================== */
 :root {
   --bg: #FBF8F2;
   --bg-tint: #F3EEE4;
-  --dark: #0F1F19;
-  --dark-2: #16291F;
-  --dark-3: #0A1712;
+  --dark: #2A1B10;
+  --dark-2: #4A2E1A;
+  --dark-3: #140D09;
   --gold: #C9A15C;
   --gold-bright: #E3C285;
   --gold-deep: #96763A;
@@ -307,7 +307,7 @@ ul {
   height: 380px;
   bottom: -180px;
   left: -120px;
-  background: radial-gradient(circle, rgba(34, 87, 66, .5), transparent 70%);
+  background: radial-gradient(circle, rgba(116, 70, 36, .5), transparent 70%);
 }
 
 .hero-beam {
@@ -496,8 +496,8 @@ ul {
   inset: 0;
   background:
     radial-gradient(circle at 30% 25%, rgba(227, 194, 133, .5), transparent 55%),
-    radial-gradient(circle at 75% 80%, rgba(45, 106, 79, .65), transparent 60%),
-    linear-gradient(160deg, #1D3A2D, #0C1B14);
+    radial-gradient(circle at 75% 80%, rgba(120, 76, 41, .7), transparent 60%),
+    linear-gradient(160deg, #6C3B1B, #2C180D);
 }
 
 .visual-arc {
@@ -1450,15 +1450,15 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(140deg, #2BB358, #1E8E44);
+  background: linear-gradient(140deg, #D8A64A, #8C5E23);
   color: #fff;
-  box-shadow: 0 14px 30px -10px rgba(30, 142, 68, .7);
+  box-shadow: 0 14px 30px -10px rgba(140, 94, 35, .7);
   transition: transform .2s ease, box-shadow .2s ease;
 }
 
 .whats-float:hover {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 20px 38px -12px rgba(30, 142, 68, .8);
+  box-shadow: 0 20px 38px -12px rgba(140, 94, 35, .8);
 }
 
 .whats-float svg {
